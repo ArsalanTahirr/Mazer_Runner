@@ -1,9 +1,8 @@
 # 🧩 Maze Runner – Multi-Level Console Game (x86 Assembly)
 
 Maze Runner is a retro-style, text-based maze game built in **80386 Intel x86 (32-bit) Assembly Language** using the **Irvine32 library**.  
-The player must navigate through **three progressively challenging mazes**, avoid walls, and reach the exit to advance.
 
-This project demonstrates low-level programming concepts like keyboard input handling, screen rendering, memory-based maps, and game logic in pure assembly.
+The player must navigate through **three progressively challenging mazes**, avoid walls, and reach the exit to advance.
 
 ---
 
