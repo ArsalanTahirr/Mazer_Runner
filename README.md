@@ -1,4 +1,4 @@
-# 🧩 Maze Runner – Multi-Level Console Game (x86 Assembly)
+# Maze Runner – Multi-Level Console Game (x86 Assembly)
 
 Maze Runner is a retro-style, text-based maze game built in **80386 Intel x86 (32-bit) Assembly Language** using the **Irvine32 library**.  
 
@@ -6,7 +6,7 @@ The player must navigate through **three progressively challenging mazes**, avoi
 
 ---
 
-## 🎮 Game Overview
+## Game Overview
 
 You control a player inside a maze and must reach the exit without walking into walls.
 
@@ -24,7 +24,7 @@ Completing a level automatically loads the next maze.
 
 ---
 
-## 🧱 Levels
+## Levels
 
 The game contains **three handcrafted maze levels**, each more complex than the last:
 
@@ -38,7 +38,7 @@ The player’s position and the exit location are tracked internally and updated
 
 ---
 
-## 🎯 Controls
+## Controls
 
 You can move the player using either:
 
@@ -56,7 +56,7 @@ Movement is blocked if a wall is in the way.
 
 ---
 
-## ⚙️ How It Works
+## How It Works
 
 This game uses:
 
@@ -70,7 +70,7 @@ Each level has its own maze layout and starting position.
 
 ---
 
-## 🛠 Built With
+## Built With
 
 - **Intel x86 Assembly (80386, 32-bit)**
 - **MASM**
@@ -79,7 +79,7 @@ Each level has its own maze layout and starting position.
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
 1. Install **Visual Studio**
 2. Install and configure **Irvine32** for MASM
@@ -89,7 +89,7 @@ Each level has its own maze layout and starting position.
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 ```
 Maze_Runner_MultiLevel/
 ├── main.asm
@@ -100,7 +100,7 @@ Maze_Runner_MultiLevel/
 
 ---
 
-## 🧠 What This Project Demonstrates
+## What This Project Demonstrates
 
 - Assembly-level game loops  
 - Real-time keyboard input  
@@ -111,7 +111,7 @@ Maze_Runner_MultiLevel/
 
 ---
 
-## 🏁 Goal
+## Goal
 
 Reach the `E` (Exit) in all three levels to win the game.
 
